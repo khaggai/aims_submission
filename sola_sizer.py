@@ -1,4 +1,6 @@
 # This program dermines the sizes of the components of a domestic solar system
+print("Do You Want To Detemine The Right Sizes of the  Components of Your SoLar System?")
+print("Let Us Help You:")
 
 #get applinces specifications from the user
 number_of_app = int(input("Type the number of appliances you intend to use: "))
@@ -7,14 +9,14 @@ for app in range(number_of_app):
     app_power = int(input(F"What is the rating of appliance {app + 1} in Watts?: "))
     app_operation_time = int(input(F"How many hours does appliance {app + 1} operates per day?: "))
     app_specs = [app_power, app_operation_time]
-    apps_specs.append(apps_specs)
+    apps_specs.append(app_specs)
 
 #determine the daily energy demand of the household
 daily_energy_demand = 0
 system_power = 0
 for app_spec in apps_specs:
-    daily_energy_demand += app_specs[0]*app_specs[1]
-    system_power += app_specs[0]
+    daily_energy_demand += app_spec[0]*app_spec[1]
+    system_power += app_spec[0]
 
 #sizing the solar pannel    
 Wp = daily_energy_demand//(5*0.8)
@@ -37,4 +39,4 @@ print(F" An inverter of: {inverter_size} Watts")
 print(F" A charge controler of: {charge_controler_size} Amps")
 print(F" A battery of: {battery_capacity} Ah")
 
-print(" Developed by: Kalemire Haggai")
+print(" You were helped by: Kalemire Haggai")
